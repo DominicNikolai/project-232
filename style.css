@@ -21,8 +21,14 @@ html {
 body {
   height: 100vh;
   width: 100%;
-  background-image: linear-gradient(to right, #f0f0f0 1px, transparent 1px),
-    linear-gradient(to bottom, #f0f0f0 1px, transparent 1px),
-    radial-gradient(circle 800px at 100% 200px, #d5c5ff, transparent);
-  background-size: 96px 64px, 96px 64px, 100% 100%;
+
+  background-image: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.06) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.06) 1px, transparent 1px),
+    radial-gradient(circle, rgba(51, 65, 85, 0.4) 1px, transparent 1px);
+  background-size: 20px 20px, 20px 20px, 20px 20px;
+  background-position: 0 0, 0 0, 0 0;
 }
